@@ -48,6 +48,6 @@ results/   benchmark outputs and visualizations
 
 ## Team
 
-- **Member 1:** particle generator, CPU reference, validation and naive CUDA.
-- **Member 2:** optimized CUDA, SoA and shared-memory tiling.
-- **Member 3:** profiling, benchmarks, plots and animation.
+- **Antonio López:** particle generator, CPU reference, validation and naive CUDA.
+- **Sergio Montañés:** optimized CUDA, SoA and shared-memory tiling.
+- **Jorge Guerrero:** profiling, benchmarks, plots and animation.
